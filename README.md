@@ -274,8 +274,11 @@ The remaining columns do not contain missing values in the supplied CSV file.
 The Power BI report consists of three pages:
 
 1. Sales Performance
-2. House Market Overview
-3. House Type Analysis
+   <img width="784" height="444" alt="image" src="https://github.com/user-attachments/assets/36d7716c-f08e-4a32-8fa9-f03cad39422e" />
+3. House Market Overview
+   <img width="783" height="446" alt="image" src="https://github.com/user-attachments/assets/5c6254d0-8dd9-4b3a-a5eb-e5c5ba9daa28" />
+5. House Type Analysis
+   <img width="791" height="444" alt="image" src="https://github.com/user-attachments/assets/9c1ea1e9-6c2b-456e-ab65-cf05b78d775e" />
 
 Each page provides a different perspective on housing transactions and allows users to explore the data through interactive visualizations.
 
